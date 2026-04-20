@@ -1,73 +1,90 @@
-# DVF Real Estate Analysis for Investment Decision
+# Analyse des données de transactions immobilières (DVF) pour la prise de décision en investissement
 
-## Project Overview
+## Présentation du projet
 
-This project focuses on analyzing French real estate transaction data (DVF) to support investment decision-making using a data-driven approach.
+Ce projet vise à analyser les données de transactions immobilières françaises (DVF) afin d'aider les investisseurs à prendre des décisions d'investissement grâce à une approche basée sur les données.
 
-The goal is to help an investor identify profitable opportunities by exploring market trends, comparing locations, and evaluating property characteristics.
+L'objectif est d'aider les investisseurs à identifier des opportunités rentables en explorant les tendances du marché, en comparant les localisations et en évaluant les caractéristiques des biens.
 
-## Objective
+## Objectif
 
-The main objective is to transform raw real estate data into actionable insights that can guide investment strategies, reduce risk, and improve decision-making.
+L'objectif principal est de transformer les données immobilières brutes en informations exploitables permettant d'orienter les stratégies d'investissement, de réduire les risques et d'améliorer la prise de décision.
 
-## Problem Statement
+## Problématique
 
-Real estate investors often face difficulties in:
+Les investisseurs immobiliers rencontrent souvent des difficultés pour :
 
-* processing large volumes of raw data
-* comparing different geographic areas
-* identifying profitable opportunities
-* estimating property value and investment potential
+* traiter de grands volumes de données brutes
+* comparer différentes zones géographiques
+* identifier les opportunités rentables
+* estimer la valeur des biens et leur potentiel d'investissement
 
-This project addresses these challenges through data cleaning, analysis, visualization, and interactive tools.
+Ce projet répond à ces défis grâce au nettoyage, à l'analyse et à la visualisation des données, ainsi qu'à des outils interactifs.
 
-## Data Sources
+## Sources de données
 
-* DVF (Demande de Valeurs Foncières) dataset
-* Enriched data including population, socio-economic indicators, transport access, and green areas
+* Base de données DVF (Demande de Valeurs Foncières)
 
-## Project Structure
+* Données enrichies incluant la population, les indicateurs socio-économiques, l'accès aux transports et les espaces verts
 
-### Data Preparation
+## Structure du projet
 
-* Cleaning and preprocessing raw DVF data
-* Handling missing values and incorrect formats
-* Creating new features such as price per square meter
+### Préparation des données
 
-### Data Exploration
+* Nettoyage et prétraitement des données DVF brutes
 
-* Descriptive statistics and trend analysis
-* Market segmentation by location, property type, and time
-* Identification of patterns and anomalies
+* Gestion des valeurs manquantes et des formats incorrects
 
-### Data Visualization
+* Création de nouvelles variables, comme le prix au mètre carré
 
-* Price evolution over time
-* Geographic distribution of real estate prices
-* Comparison across property types and regions
+### Exploration des données
 
-### Interactive Application
+* Statistiques descriptives et analyse des tendances
 
-* Streamlit dashboard for real estate analysis
-* Filtering by location, price, type of property, and time
-* Investment indicators such as:
+* Segmentation du marché par localisation, type de bien et période
 
-  * rental yield
-  * cash flow
-  * price trends
-* Investment recommendations based on multiple criteria
+* Identification des tendances et des anomalies
 
-## Key Features
+### Visualisation des données
 
-* Analysis of price per square meter by area
-* Identification of high-potential investment zones
-* Comparison between different types of properties
-* Financial indicators for investment evaluation
-* Interactive dashboard for decision support
+* Évolution des prix au fil du temps
 
-## Tools and Technologies
+* Répartition géographique des prix de l'immobilier
+
+* Comparaison entre les types de biens et les régions
+
+### Application interactive
+
+* Tableau de bord Streamlit pour l'analyse immobilière
+
+* Filtrage par localisation, prix, type de bien et période
+
+* Indicateurs d'investissement, tels que :
+
+* Rendement locatif
+
+* Flux de trésorerie
+
+* Tendances des prix
+
+* Recommandations d'investissement basées sur de multiples critères
+
+## Fonctionnalités clés
+
+* Analyse du prix au mètre carré par zone
+
+* Identification des zones d'investissement à fort potentiel
+
+* Comparaison Comparaison entre différents types de biens immobiliers
+
+* Indicateurs financiers pour l'évaluation des investissements
+
+* Tableau de bord interactif d'aide à la décision
+
+## Outils et technologies
 
 * Python
+
 * Pandas
 * NumPy
 * Matplotlib
@@ -75,17 +92,20 @@ This project addresses these challenges through data cleaning, analysis, visuali
 * Streamlit
 * Jupyter Notebook
 
-## Files
+## Fichiers
 
-* data cleaning notebook
-* data exploration notebook
-* data visualization notebook
-* streamlit application
+* Notebook de nettoyage des données
+
+* Notebook d'exploration des données
+
+* Notebook de visualisation des données
+
+* Application Streamlit
 
 ## Conclusion
 
-This project demonstrates the ability to transform real estate data into meaningful insights and decision-support tools. It combines data processing, analysis, visualization, and application development to solve a real-world investment problem.
+Ce projet démontre la capacité de transformer des données immobilières en informations pertinentes et en outils d'aide à la décision. Il combine le traitement, l'analyse et la visualisation des données, ainsi que le développement d'applications, pour résoudre un problème d'investissement concret.
 
-## Author
+## Auteur
 
-Personal data analysis project focused on real estate investment.
+Projet personnel d'analyse de données axé sur l'investissement immobilier.
